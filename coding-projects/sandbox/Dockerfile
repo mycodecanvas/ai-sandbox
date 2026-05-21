@@ -18,5 +18,4 @@ RUN npm install -g @anthropic-ai/claude-code
 
 USER dev
 
-
 WORKDIR /workspace
