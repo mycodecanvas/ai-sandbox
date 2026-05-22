@@ -23,7 +23,7 @@ run() {
     --rm \
     --name sandbox-dev \
     -v "$PROJECT_PATH":/workspace \
-    -v ~/.config/claude:/home/dev/.config/claude:ro \
+    -v $CLAUDE_VOLUME:/home/dev/.config/claude \
     -p 3000:3000 \
     --memory=4g \
     --cpus=2 \
